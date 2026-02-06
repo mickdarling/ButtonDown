@@ -1,0 +1,10 @@
+{
+    "targetHost": "192.168.1.100",
+    "targetPort": 12345,
+    "sharedSecret": "your-btt-shared-secret",
+    "ucEdge": "right",
+    "edgeThreshold": 2,
+    "movementTimeout": 0.15,
+    "trustSelfSignedCert": true,
+    "verbose": false
+}
